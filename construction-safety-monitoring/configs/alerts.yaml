@@ -1,0 +1,17 @@
+# Debounce / cooldown settings for alerts
+min_violation_frames: 10     # must persist for N frames
+cooldown_seconds: 10         # after alert, wait before re-alert
+
+# Which violations matter most
+severity:
+  missing_helmet: HIGH
+  missing_vest: MEDIUM
+  missing_both: CRITICAL
+
+# class mappings (update if your dataset differs)
+classes:
+  person: person
+  helmet_ok: hardhat
+  vest_ok: safety-vest
+  helmet_bad: no-hardhat
+  vest_bad: no-safety-vest

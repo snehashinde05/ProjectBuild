@@ -1,0 +1,13 @@
+project_dir: runs/fasterrcnn
+epochs: 10
+batch: 4
+lr: 0.005
+weight_decay: 0.0005
+momentum: 0.9
+device: cpu        # cuda or cpu
+num_workers: 2
+seed: 42
+
+# training image size (simple resize)
+min_size: 640
+max_size: 640

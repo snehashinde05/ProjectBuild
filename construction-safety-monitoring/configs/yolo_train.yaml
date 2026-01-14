@@ -1,0 +1,12 @@
+project_dir: runs/yolo
+model: yolov8n.pt
+imgsz: 640
+epochs: 20
+batch: 4
+device: cpu
+workers: 2
+patience: 10
+seed: 42
+
+conf: 0.25
+iou: 0.5
